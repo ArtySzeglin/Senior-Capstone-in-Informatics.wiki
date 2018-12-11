@@ -1,4 +1,4 @@
-# **Syntax for a form validation. Maybe something like “Not a Robot” box, and the user would have to click it.**
+ **Syntax for a form validation. Maybe something like “Not a Robot” box, and the user would have to click it.**
 
 `function validateForm() {`
     `var x = document.forms["myForm"]["fname"].value;`
@@ -8,14 +8,16 @@
     `}`
 `}`
 
-# **Automatic HTML form validation Syntax**:
+
+ **Automatic HTML form validation Syntax**:
 
 `<form name="myForm" action="/action_page.php" onsubmit="return validateForm()" method="post">`
 `Name: <input type="text" name="fname">`
 `<input type="submit" value="Submit">`
 `</form>`
 
-# **Form “Enctype”, specifies how the form-data should be encoded when submitting it to the server.:**
+
+ **Form “Enctype”, specifies how the form-data should be encoded when submitting it to the server.:**
 
 `<form action="/action_page_binary.asp" method="post" enctype="multipart/form-data">`
   `First name: <input type="text" name="fname"><br>`
@@ -24,7 +26,7 @@
 `</form>`
 
 
-**# Found a link for “HTML Security” with some example syntax.**
+** Found a link for “HTML Security” with some example syntax.**
 
 _https://html5sec.org/_
 
