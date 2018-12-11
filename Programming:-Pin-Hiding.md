@@ -11,11 +11,11 @@ https://developers.google.com/maps/documentation/javascript/examples/marker-clus
 
 The link shows multiple cluster for Australia, and how to create clusters. In the syntax it display the lat/long for all the markers. Since we aren't using lat/long, they can be changed to the name of each marker, like Hamilton St & Grand St Parking Lot. 
 
- var locations = [
-        {lat: -31.563910, lng: 147.154312},    	Hamilton St & Grand St Parking Lot. 
-        {lat: -33.718234, lng: 150.363181},	Cathedral of the Immaculate Conception
-        {lat: -33.727111, lng: 150.371124},	Academy Park
-                 ]
+ `var locations = [`
+        `{lat: -31.563910, lng: 147.154312},    	Hamilton St & Grand St Parking Lot. `
+        `{lat: -33.718234, lng: 150.363181},	Cathedral of the Immaculate Conception`
+        `{lat: -33.727111, lng: 150.371124},	Academy Park`
+                 `]`
 
 This website shows a simple demo for another map gluster. The author also provides the code in GitHub.
 
