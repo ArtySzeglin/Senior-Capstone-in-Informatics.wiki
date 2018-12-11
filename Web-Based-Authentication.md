@@ -43,7 +43,7 @@ The server creates a session for the user after the user logs in. Session-based 
 
 https://www.codementor.io/mayowa.a/how-to-build-a-simple-session-based-authentication-syste m-with-nodejs-from-scratch-6vn67mcy3 
 
-**HTTP Authentication: **
+**HTTP Authentication**:
 
 This is a simple authentication scheme built into the HTTP protocol. An HTTP user agent simply provides a username and password to prove their authentication. This approach does not require cookies, session IDs, login pages, and other such specialty solutions, and because it uses the HTTP header itself, there’s no need to handshakes or other complex response systems. 
 
