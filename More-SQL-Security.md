@@ -24,28 +24,28 @@
 `</form>`
 
 
-Found a link for “HTML Security” with some example syntax. 
+**Found a link for “HTML Security” with some example syntax. **
 
-https://html5sec.org/
+_https://html5sec.org/_
 
-This is a website for PHP, with some example syntax as well. It shows an example of an SQL Infection and how to prevent one with different syntax. 
+**This is a website for PHP, with some example syntax as well. It shows an example of an SQL Infection and how to prevent one with different syntax. **
 
-https://www.acunetix.com/websitesecurity/php-security-1/
+_https://www.acunetix.com/websitesecurity/php-security-1/_
 
-File Inclusion Vulnerabilities and Defenses Against Them
+**File Inclusion Vulnerabilities and Defenses Against Them**
 
 A file inclusion vulnerability is a type of vulnerability that is most commonly found to affect web applications that rely on a scripting run time.
 
-https://www.pivotpointsecurity.com/blog/file-inclusion-vulnerabilities/
+_https://www.pivotpointsecurity.com/blog/file-inclusion-vulnerabilities/_
 
 
-DOM based Cross-site scripting:
+**DOM based Cross-site scripting:**
 
 a type of XSS attack where the JavaScript code embedded in a webpage is modified so unexpected JavaScript is run, allowing the attacker to access cookies or other sensitive data. It does not modify the HTML on the victim webpage like a traditional XSS, but it can be just as damaging.
 
-https://www.netsparker.com/blog/web-security/dom-based-cross-site-scripting-vulnerability/
+_https://www.netsparker.com/blog/web-security/dom-based-cross-site-scripting-vulnerability/_
 
-Buffer overflow:
+**Buffer overflow:**
 
 Buffer Overflow attack implies the deliberate overflowing of the buffer memory that is reserved for the users input. When an application awaits a users input, it allocates a stack with a memory location where the input data by the user is fed.
 
