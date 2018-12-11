@@ -26,7 +26,7 @@
 `</form>`
 
 
-** Found a link for “HTML Security” with some example syntax.**
+**Found a link for HTML Security with some example syntax.**
 
 _https://html5sec.org/_
 
