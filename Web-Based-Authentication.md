@@ -27,7 +27,7 @@ Cookie authentication process works as follows:
 
 (One downside of this method is that the server has to store all the session data for every user that comes to the website.) 
 
-**Token authentication**: 
+Token authentication: 
 - User provides credentials 
 - Server verifies credentials and returns a signed token. 
 - Token is stored in client side 
