@@ -80,14 +80,14 @@ Vulnerabilities in database protocols may allow unauthorized data access, corrup
 
 (More information on Slammer worm source code  https://www.sans.org/security-resources/malwarefaq/ms-sql-exploit)
 
-Countermeasure:
+**Countermeasure**:
 
 Parsing and validating SQL communications to make sure they are not malformed.
 
-Weak authentication:
+**Weak authentication**:
 
 Weak authentication schemes allow attackers to assume the identity of legitimate database users. Specific attack strategies include brute force attacks, social engineering.
 
-Countermeasure:
+**Countermeasure**:
 
 Implementation of passwords or two-factor authentication for the database server.
