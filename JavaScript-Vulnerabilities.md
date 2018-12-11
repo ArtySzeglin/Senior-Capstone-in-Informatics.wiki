@@ -26,13 +26,17 @@ Below mentioned HTML code can be used by hacker for utilizing malicious data. Th
 
 
 This code will allow transferring of victim’s session ID to hacker’s site and therefore it can be misused as hackers gain access to it.
-Prevention:
+
+**Prevention:**
+
 For getting rid of JavaScript security concerns related to DOM-based XSS,
-It is always suggested to avoid using sources
-Avoid using sinks whenever possible
-If both the above are unavoidable, perform white-list based filtering on sources.
-Additionally, perform proper encoding before sending data to a sink.
- Cross-Site Request Forgery (CSRF)
+
+- It is always suggested to avoid using sources
+- Avoid using sinks whenever possible
+- If both the above are unavoidable, perform white-list based filtering on sources.
+- Additionally, perform proper encoding before sending data to a sink.
+
+ **Cross-Site Request Forgery (CSRF)**
 Problem:
 Cross-Site Request Forgery allows logging into victim’s browser to make a forged HTTP request.
 Also, it allows victim’s session cookie (along with other automatically included access information) available to a vulnerable-web-application. This gives the hacker the permission to force the victim’s browser to generate requests. The attack disguises itself as a legal request coming from the victim’s end. 
