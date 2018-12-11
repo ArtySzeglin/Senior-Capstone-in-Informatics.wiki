@@ -23,7 +23,7 @@ Data from all potentially untrusted sources should be subject to input validatio
 
 A web application firewall filters, monitors, and blocks HTTP traffic to and from a web application. A WAF is differentiated from a regular firewall in that a WAF is able to filter the content of specific web applications while regular firewalls serve as a safety gate between servers.
 
-3.** Server Hardening**
+3.**Server Hardening**
 
 A server system contributes to the entire list of web applications hosted on it. By hardening the server security, you can protect against web application attacks as well.
 
@@ -39,7 +39,8 @@ The following list contains the key areas need to be secured on a server platfor
 - Keep the sensitive directories on read only status
 - Implement Data Encryption
 
-4. IP Filtering
+4. **IP Filtering**
+
 IP Filtering is the process of denying unwanted or malicious IP requests. With this feature turned on, you can deny or allow requests based on their IP address.
 5. Penetration Testing
 Penetration Testing is the process of finding and fixing security vulnerabilities. The PenTesting process ensures using the top security tools for finding and fixing security loopholes.
