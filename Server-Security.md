@@ -44,9 +44,9 @@ Summary:
 
 A firewall is a piece of software (or hardware) that controls what services are exposed to the network. This means blocking or restricting access to every port except for those that should be publicly available. By default, there are services that may be running on a typical server. 
 
-Public Services: accessed by anyone on internet
-Private Services: accessed by only authorized accounts
-Internal Services: services within the server accessed without being exposed  unknown entities.
+- Public Services: accessed by anyone on internet
+- Private Services: accessed by only authorized accounts
+- Internal Services: services within the server accessed without being exposed  unknown entities.
 
 Firewalls are an essential part of any server configuration. Even if your services themselves implement security features or are restricted to the interfaces you'd like them to run on, a firewall serves as an extra layer of protection.
 
