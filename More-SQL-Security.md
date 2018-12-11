@@ -53,28 +53,28 @@ _https://www.netsparker.com/blog/web-security/dom-based-cross-site-scripting-vul
 
 Buffer Overflow attack implies the deliberate overflowing of the buffer memory that is reserved for the users input. When an application awaits a users input, it allocates a stack with a memory location where the input data by the user is fed.
 
-Excessive privileges:
+**Excessive privileges**:
 
 When users (or applications) are granted database privileges that exceed the requirements of their job function, these privileges may be used to gain access to confidential information. 
 
-Unauthorized privilege elevation:
+**Unauthorized privilege elevation**:
 
 Attackers may take advantage of vulnerabilities in database management software to convert low-level access privileges to high-level access privileges. For example, an attacker might take advantage of a database buffer overflow vulnerability to gain administrative privileges.
 
-Countermeasure: 
+**Countermeasure**: 
 
 Privilege elevation exploits can be defeated with a combination of query-level access control and traditional intrusion prevention systems (IPS).
 
-Platform vulnerabilities:
+**Platform vulnerabilities**:
 
 Vulnerabilities in underlying operating systems may lead to unauthorized data access and corruption. 
 
-Countermeasure:
+**Countermeasure**:
 
 IPS tools are a good way to identify and/or block attacks designed to exploit known database platform vulnerabilities.
 
 
-Database protocol vulnerabilities:
+**Database protocol vulnerabilities**:
 
 Vulnerabilities in database protocols may allow unauthorized data access, corruption or availability. For example, the SQL Slammer worm took advantage of a Microsoft SQL Server protocol vulnerability to execute attack code on target database servers.
 
