@@ -15,26 +15,37 @@ known. When the user attempts to re-enter the system, their unique key (sometime
 
 **OAuth **: 
 A user logs into a system. That system will then request authentication, usually in the form of a token. The user will then forward this request to an authentication server, which will either reject or allow this authentication. From here, the token is provided to the user, and then to the requester. Such a token can then be checked at any time independently of the user by the requester for validation, and can be used over time with strictly limited scope and age of validity. 
+
 Most commonly used tools for authentication and authorization (server based), Cookies and Token authentication. 
+
 Cookie authentication process works as follows: 
 - Enter login credentials 
 - Server verifies given credentials, creates a session and stores in database. 
 - Cookie + Session ID will be kept in client side(User browser) 
 - For consequent requests, session ID will be verified against database. 
 - Session will be destroyed from client and server side once the use logs out. 
+
 (One downside of this method is that the server has to store all the session data for every user that comes to the website.) 
-Token authentication: 
+
+**Token authentication**: 
 - User provides credentials 
 - Server verifies credentials and returns a signed token. 
 - Token is stored in client side 
 - Subsequent requests to the server will be sent with the token as authentication header 
 (HTTP header). 
+
 - Server verifies the token (JSON web token) and return required data. 
 - Token is destroyed in client, once the user logs out. 
-Session based Authentication: 
+
+**Session based Authentication: **
+
 The server creates a session for the user after the user logs in. Session-based authentication makes use of cookie stored in the user's browser in order to verify their identity after Login. This website shows how to create session based authentication, showing the steps and the packages needed . 
+
 https://www.codementor.io/mayowa.a/how-to-build-a-simple-session-based-authentication-syste m-with-nodejs-from-scratch-6vn67mcy3 
-HTTP Authentication: 
+
+**HTTP Authentication: **
+
 This is a simple authentication scheme built into the HTTP protocol. An HTTP user agent simply provides a username and password to prove their authentication. This approach does not require cookies, session IDs, login pages, and other such specialty solutions, and because it uses the HTTP header itself, there’s no need to handshakes or other complex response systems. 
+
 The following site shows how this method works, it is very detailed and shows how to implement certain methods. 
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication 
