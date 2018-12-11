@@ -1,4 +1,4 @@
-Research: map APIs (JavaScript)
+Research: Map APIs (JavaScript)
 
 Research: Weather APIs
 
