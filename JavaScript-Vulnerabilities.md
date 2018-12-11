@@ -71,13 +71,13 @@ https://media.blackhat.com/bh-us-11/Sullivan/BH_US_11_Sullivan_Server_Side_WP.pd
       `var bankData = eval("(" + data + ")");`
       `bankQuery(bankData.balance);`
 
-To prevent server-side js injection attacks:
+**To prevent server-side js injection attacks:**
 
 Validate user inputs on server side before processing
 Do not use eval()function to parse user inputs. Avoid using other commands with similar effect, such as setTimeOut(), setInterval(), and Function().
 For parsing JSON input, instead of using eval(), use a safer alternative such as JSON.parse(). For type conversions use type related parseXXX()methods.
 Include "use strict"at the beginning of a function, which enables strict mode within the enclosing function scope.
 
-More useful information on SSJI.
+**More useful information on SSJI.**
 
-https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html
+_https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html_
