@@ -9,7 +9,7 @@ The cluster would only show up at a certain zoom level.
 
 https://developers.google.com/maps/documentation/javascript/examples/marker-clustering#try-it-yourself
 
-	The link shows multiple cluster for Australia, and how to create clusters. In the syntax it display the lat/long for all the markers. Since we aren't using lat/long, they can be changed to the name of each marker, like Hamilton St & Grand St Parking Lot. 
+The link shows multiple cluster for Australia, and how to create clusters. In the syntax it display the lat/long for all the markers. Since we aren't using lat/long, they can be changed to the name of each marker, like Hamilton St & Grand St Parking Lot. 
 
  var locations = [
         {lat: -31.563910, lng: 147.154312},    	Hamilton St & Grand St Parking Lot. 
