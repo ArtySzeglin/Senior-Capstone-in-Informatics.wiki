@@ -11,15 +11,15 @@ Implementing TLS protocol, Transport Layer Security, would be a beneficial step 
 
 Pros:
 
--Prevents intruders from tampering with the communication between your website and web browsers. Intruders can be malicious attackers or benign invaders like ISPs or hotels that inject ads into pages. Sensitive data, such as the user’s login credentials, credit card details, and email info, must never be revealed over the network.
+Prevents intruders from tampering with the communication between your website and web browsers. Intruders can be malicious attackers or benign invaders like ISPs or hotels that inject ads into pages. Sensitive data, such as the user’s login credentials, credit card details, and email info, must never be revealed over the network.
 
--Prevents intruders from passively listening to communications with your server. This is a somewhat elusive, but growing, security threat 
+Prevents intruders from passively listening to communications with your server. This is a somewhat elusive, but growing, security threat 
 
 Cons:
 
--TLS will add latency to your site’s traffic.
--The handshake is resource-intensive. It uses asymmetric encryption to establish a session key, which then allows the client and server to switch to a faster symmetric encryption.
--TLS will add complexity to your server management. You will need to get a certificate installed on your web server and maintain the validity of that certificate. Nowadays, there are automated tools for (domain-validated) certificate management.
+- TLS will add latency to your site’s traffic.
+- The handshake is resource-intensive. It uses asymmetric encryption to establish a session key, which then allows the client and server to switch to a faster symmetric encryption.
+- TLS will add complexity to your server management. You will need to get a certificate installed on your web server and maintain the validity of that certificate. Nowadays, there are automated tools for (domain-validated) certificate management.
 
 
 **Internet Protocol Security  (IPSec)**
