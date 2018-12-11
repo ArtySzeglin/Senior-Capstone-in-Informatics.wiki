@@ -37,14 +37,21 @@ For getting rid of JavaScript security concerns related to DOM-based XSS,
 - Additionally, perform proper encoding before sending data to a sink.
 
  **Cross-Site Request Forgery (CSRF)**
+
 Problem:
+
 Cross-Site Request Forgery allows logging into victim’s browser to make a forged HTTP request.
+
 Also, it allows victim’s session cookie (along with other automatically included access information) available to a vulnerable-web-application. This gives the hacker the permission to force the victim’s browser to generate requests. The attack disguises itself as a legal request coming from the victim’s end. 
-Prevention:
-Use of unique token inside hidden field or URL.
-Referrer Header or Origin must be verified.
-Incorporating captcha.
- Server-side JavaScript Injection (SSJI)
+
+**Prevention:**
+
+- Use of unique token inside hidden field or URL.
+- Referrer Header or Origin must be verified.
+- Incorporating captcha.
+
+** Server-side JavaScript Injection (SSJI)**
+
 Problem:
  SSJI is among one of the most crippling web application vulnerabilities on the web today.
 
@@ -53,18 +60,16 @@ Some more info on SSJI :
 https://media.blackhat.com/bh-us-11/Sullivan/BH_US_11_Sullivan_Server_Side_WP.pdf
 
 
-Example as attack scenario:
+**Example as attack scenario**:
 
-var http = require('http');
-http.createServer(function (request, response) {
-  if (request.method === 'POST') {
-    var data = '';
-    request.addListener('data', function(chunk) { data += chunk; });
-    request.addListener('end', function() {
-      var bankData = eval("(" + data + ")");
-      bankQuery(bankData.balance);
-
-
+`var http = require('http');`
+`http.createServer(function (request, response) {`
+  `if (request.method === 'POST') {`
+    `var data = '';`
+    `request.addListener('data', function(chunk) { data += chunk; });`
+    `request.addListener('end', function() {`
+      `var bankData = eval("(" + data + ")");`
+      `bankQuery(bankData.balance);`
 
 To prevent server-side js injection attacks:
 
