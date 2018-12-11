@@ -27,7 +27,7 @@ Cookie authentication process works as follows:
 
 (One downside of this method is that the server has to store all the session data for every user that comes to the website.) 
 
-Token authentication: 
+**Token authentication**: 
 - User provides credentials 
 - Server verifies credentials and returns a signed token. 
 - Token is stored in client side 
@@ -37,7 +37,7 @@ Token authentication:
 - Server verifies the token (JSON web token) and return required data. 
 - Token is destroyed in client, once the user logs out. 
 
-**Session based Authentication: **
+**Session based Authentication**: 
 
 The server creates a session for the user after the user logs in. Session-based authentication makes use of cookie stored in the user's browser in order to verify their identity after Login. This website shows how to create session based authentication, showing the steps and the packages needed . 
 
