@@ -1,14 +1,15 @@
 
 **Most common attacks on Websites and servers:**
 
-Denial-of-service (DoS) and distributed denial-of-service (DDoS) attacks.
-Man-in-the-middle (MitM) attack.
-Phishing and spear phishing attacks.
-Drive-by attack.
-Password attack.
-SQL injection attack.
-Cross-site scripting (XSS) attack.
-Eavesdropping attack.
+- Denial-of-service 
+- (DoS) and distributed denial-of-service (DDoS) attacks.
+- Man-in-the-middle (MitM) attack.
+- Phishing and spear phishing attacks.
+- Drive-by attack.
+- Password attack.
+- SQL injection attack.
+- Cross-site scripting (XSS) attack.
+- Eavesdropping attack.
 
 
 **Ways to stop the attacks**
